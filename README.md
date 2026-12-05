@@ -2,7 +2,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--1874--7588-green)](https://orcid.org/0009-0005-1874-7588)
 
-I am a high school student interested in pure mathematics and mathematical philosophy. My primary research focuses on the structural evolution of hyperoperations. I am currently exploring the "Nested Series Folding Form" and the \(plu_n\) operator system, aiming to investigate the unification of addition, multiplication, and exponentiation, as well as continuous fractional-order extensions.
+I am a high school student interested in pure mathematics and mathematical philosophy. My primary research focuses on the structural evolution of hyperoperations. I am currently exploring the "Nested Series Folding Form" and the plu<sub>n</sub> operator system, aiming to investigate the unification of addition, multiplication, and exponentiation, as well as continuous fractional-order extensions.
 
 **Keywords:** Hyperoperations, Discrete Mathematics, Mathematical Philosophy, Combinatorial Traversals, Algorithmic Isomorphism
 
@@ -30,8 +30,8 @@ I am a high school student interested in pure mathematics and mathematical philo
 > *所有预印本均包含严格的数学证明、LaTeX 源码及可复现的 Python 模拟。*
 
 ## Ongoing Work / 持续工作
-- **\(plu_n\) operator system**: Exploring the unification of hyperoperations and continuous fractional-order extensions.  
-  *\(plu_n\) 运算体系：探索超运算及连续分数阶延拓的统一。*
+- **plu<sub>n</sub> operator system**: Exploring the unification of hyperoperations and continuous fractional-order extensions.  
+  *plu<sub>n</sub> 运算体系：探索超运算及连续分数阶延拓的统一。*
 
 ## Contact / 联系方式
 - **Email:** [lan20110720@outlook.com](mailto:lan20110720@outlook.com)
