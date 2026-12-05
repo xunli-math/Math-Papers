@@ -10,7 +10,7 @@ I am a high school student interested in pure mathematics and mathematical philo
 
 ### 2026
 
-*   **Nested Series Folding Operator: Formal Notation and Algorithmic Isomorphism Analysis of Combinatorial Traversals** (Published: Nov 8, 2026)  
+*   **Nested Series Folding Operator: Formal Notation and Algorithmic Isomorphism Analysis of Combinatorial Traversals** 
     *Topic: Formalizing depth combinatorial traversals with state updates, dynamic boundary control, and algorithmic isomorphism via abstract operators.*  
     **DOI:** [10.5281/zenodo.24047098](https://doi.org/10.5281/zenodo.24047098)
 
@@ -34,3 +34,4 @@ I am a high school student interested in pure mathematics and mathematical philo
 ## Contact
 - **ORCID:** [https://orcid.org/0009-0005-1874-7588](https://orcid.org/0009-0005-1874-7588)
 - **GitHub:** [@xunli-math](https://github.com/xunli-math)
+- **Email:** [lan20110720@outlook.com](mailto:lan20110720@outlook.com)
